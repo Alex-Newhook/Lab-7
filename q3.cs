@@ -1,6 +1,6 @@
 class Program3
 {
-    static void Main3()
+    static void Main()
     {
         try
         {

@@ -13,3 +13,18 @@
 /Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/Lab-7.pdb
 /Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/Lab-7.genruntimeconfig.cache
 /Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/ref/Lab-7.dll
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/bin/Debug/net10.0/Lab-7
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/bin/Debug/net10.0/Lab-7.deps.json
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/bin/Debug/net10.0/Lab-7.runtimeconfig.json
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/bin/Debug/net10.0/Lab-7.dll
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/bin/Debug/net10.0/Lab-7.pdb
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/obj/Debug/net10.0/Lab-7.GeneratedMSBuildEditorConfig.editorconfig
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/obj/Debug/net10.0/Lab-7.AssemblyInfoInputs.cache
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/obj/Debug/net10.0/Lab-7.AssemblyInfo.cs
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/obj/Debug/net10.0/Lab-7.csproj.CoreCompileInputs.cache
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/obj/Debug/net10.0/Lab-7.sourcelink.json
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/obj/Debug/net10.0/Lab-7.dll
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/obj/Debug/net10.0/refint/Lab-7.dll
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/obj/Debug/net10.0/Lab-7.pdb
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/obj/Debug/net10.0/Lab-7.genruntimeconfig.cache
+/Users/catiaruestaalonso/Documents/Lab7/Lab-7/obj/Debug/net10.0/ref/Lab-7.dll
