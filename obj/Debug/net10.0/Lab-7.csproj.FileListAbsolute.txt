@@ -1,0 +1,15 @@
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/bin/Debug/net10.0/Lab-7
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/bin/Debug/net10.0/Lab-7.deps.json
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/bin/Debug/net10.0/Lab-7.runtimeconfig.json
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/bin/Debug/net10.0/Lab-7.dll
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/bin/Debug/net10.0/Lab-7.pdb
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/Lab-7.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/Lab-7.AssemblyInfoInputs.cache
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/Lab-7.AssemblyInfo.cs
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/Lab-7.csproj.CoreCompileInputs.cache
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/Lab-7.sourcelink.json
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/Lab-7.dll
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/refint/Lab-7.dll
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/Lab-7.pdb
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/Lab-7.genruntimeconfig.cache
+/Users/alex/Documents/Comp 1030/Comp10302026/lab7/Lab-7/obj/Debug/net10.0/ref/Lab-7.dll
