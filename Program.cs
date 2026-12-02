@@ -2,19 +2,12 @@
 {
     static void Main()
     {
-        int price = 25;
-        int quantity = 4;
+        int mark1 = 80;
+        int mark2 = 90;
+        int mark3 = 70;
  
-        int subtotal = price * quantity;
+        int average = mark1 + mark2 + mark3;
  
-        int discount = 10;
- 
-        int finalTotal = subtotal - discount;
- 
-        Console.WriteLine("Price: " + price);
-        Console.WriteLine("Quantity: " + quantity);
-        Console.WriteLine("Subtotal: " + subtotal);
-        Console.WriteLine("Discount: " + discount);
-        Console.WriteLine("Final Total: " + finalTotal);
+        Console.WriteLine("Student Average: " + average);
     }
 }
