@@ -11,3 +11,4 @@
         Console.WriteLine("Student Average: " + average);
     }
 }
+//step 1 runs and gives the correct answer 
