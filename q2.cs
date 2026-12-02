@@ -1,6 +1,6 @@
-class Program
+class Program2
 {
-    static void Main()
+    static void Main2()
     {
         int price = 25;
         int quantity = 4;
